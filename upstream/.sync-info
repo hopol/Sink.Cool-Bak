@@ -1,5 +1,5 @@
-commit=e8253159576764036071d09a49cb9cb18ce319d8
-timestamp=2026-12-21T08:19:59Z
+commit=ad05c6eb24cd1d15ccca9e79b893fc8094a82cbe
+timestamp=2026-12-26T08:04:33Z
 upstream_url=https://github.com/miantiao-me/sink
 upstream_branch=master
-version=0.4.0
+version=0.4.1
